@@ -1,0 +1,14 @@
+Parameter,Value,Scope
+Interval_minutes,5,Study horizon
+Wind_forecast_reduction,0.1,"All wind farms, all intervals"
+Intervals,288,Study horizon
+Start_hour,12:00 PM,Study horizon
+Regulation_fraction_day_1,0.02|0.04|0.06,SAA scheduling relative to peak load
+Regulation_fraction_day_2_and_3,0.06,SAA scheduling relative to peak load
+SAA_samples,50,Baseline SAA scheduling
+SAA_seed,1234,Baseline SAA scheduling
+MC_samples,5000,Monte Carlo validation
+MC_seed,2025,Monte Carlo validation
+Unavailability_penalty_USD_per_MWh,500,SAA objective and Monte Carlo evaluation.
+Load_curtailment_penalty_USD_per_MWh,10000,SAA objective and Monte Carlo evaluation
+Wind_curtailment_penalty_USD_per_MWh,30,SAA objective and Monte Carlo evaluation
