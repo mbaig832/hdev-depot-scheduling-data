@@ -38,4 +38,4 @@ Each `System_Scenario` ID identifies a joint scenario with 10 rows, one per depo
 
 The study uses measured vehicle speed and battery state of charge to illustrate daily operating patterns for the OK Produce fleet in Fresno, California. The records cover a Freightliner eCascadia and an Orange EV terminal tractor tracked during the 2023 Run on Less – Electric DEPOT demonstration.
 
-The original data are available through the [2023 Run on Less – Electric DEPOT data dashboard](https://results-2023.runonless.com/).
+The [2023 Run on Less – Electric DEPOT data dashboard](https://results-2023.runonless.com/) presents results for all participating depots. Select **OK Produce (Fresno)** to view results for the depot whose vehicle records are included in this repository.
