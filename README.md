@@ -11,7 +11,7 @@ This repository provides the input data for a study of heavy-duty electric vehic
 | [Parameters](Parameters/) | HDEV depot specifications and experiment settings, including reserve requirements, sample sizes, and penalty coefficients. |
 | [Scenarios](Scenarios/) | Depot-level arrival-time and initial-SOC scenarios for the baseline and distributional sensitivity cases. |
 | [Representative49](Scenarios/Representative49/) | The 49 weighted joint arrival-time and initial-SOC scenarios used to compare expected-cost and risk-averse scheduling. |
-| [Telemetry](Telemetry/) | Source and download information for vehicle speed and battery state-of-charge data from the OK Produce fleet in Fresno, California, collected during the 2023 Run on Less – Electric DEPOT demonstration. |
+| [Telemetry](Telemetry/) | Vehicle speed and battery state-of-charge records for the OK Produce fleet in Fresno, California, from the 2023 Run on Less – Electric DEPOT demonstration. |
 
 ## Time horizon and profiles
 
